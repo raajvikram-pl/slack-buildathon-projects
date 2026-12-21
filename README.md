@@ -11,7 +11,7 @@ Three hands-on automation projects built and tested inside a Slack Developer San
 * **Key tech & security:** Google Apps Script, Webhooks, least-privilege OAuth scopes (`chat:write`, `commands` — no channel history read access).
 * **Live Showcase:** [Compliment Bot on Handshake](https://app.joinhandshake.com/ai-showcase/projects/3979138)
 * **Preview:**
-  ![Compliment Bot](compliment-bot/compliment-bot.png)
+  ![Compliment Bot](compliment-bot/compliment-bot.jpeg)
 
 ---
 
@@ -22,7 +22,7 @@ Three hands-on automation projects built and tested inside a Slack Developer San
 * **Key tech:** Slack Workflow Builder, conditional branching, automated notifications.
 * **Live Showcase:** [Intake Request Router on Handshake](https://app.joinhandshake.com/ai-showcase/projects/3978406)
 * **Preview:**
-  ![Intake Request Router](intake-request-router/intake-router.png)
+  ![Intake Request Router](intake-request-router/intake-router.jpeg)
 
 ---
 
@@ -31,7 +31,7 @@ Three hands-on automation projects built and tested inside a Slack Developer San
 * **Refinements:** Configured with a 48-hour look-back window, a custom motivational sign-off, and a footer flagging unconnected sources (Calendar, Email, Docs).
 * **Live Showcase:** [My Chief of Staff on Handshake](https://app.joinhandshake.com/ai-showcase/projects/3979166)
 * **Preview:**
-  ![My Chief of Staff](my-chief-of-staff/morning-briefing.png)
+  ![My Chief of Staff](my-chief-of-staff/morning-briefing.jpeg)
 
 ---
 
